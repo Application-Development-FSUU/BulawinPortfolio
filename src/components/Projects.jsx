@@ -6,7 +6,8 @@ const projects = [
     title: 'E-Commerce Platform',
     description: 'A full-featured e-commerce platform with product filtering, cart management, and secure checkout. Built with React and Node.js backend.',
     tags: ['React', 'Node.js', 'MongoDB', 'Stripe'],
-    image: 'https://source.unsplash.com/collection/190727/400x300?sig=1',
+    icons: ['⚛️', '💚', '🍃', '💳'],
+    image: '/images/project1.svg',
     live: '#',
     source: '#'
   },
@@ -14,7 +15,8 @@ const projects = [
     title: 'Task Management App',
     description: 'Collaborative task management tool with real-time updates, user authentication, and intuitive drag-and-drop interface.',
     tags: ['React', 'Firebase', 'Framer Motion'],
-    image: 'https://source.unsplash.com/collection/1163637/400x300?sig=2',
+    icons: ['⚛️', '🔥', '✨'],
+    image: '/images/project2.svg',
     live: '#',
     source: '#'
   },
@@ -22,7 +24,8 @@ const projects = [
     title: 'Data Visualization Dashboard',
     description: 'Interactive analytics dashboard with real-time data visualization, custom charts, and performance metrics tracking.',
     tags: ['React', 'D3.js', 'APIs', 'Chart.js'],
-    image: 'https://source.unsplash.com/collection/1127163/400x300?sig=3',
+    icons: ['⚛️', '📊', '🔌', '📈'],
+    image: '/images/project3.svg',
     live: '#',
     source: '#'
   },
@@ -30,7 +33,8 @@ const projects = [
     title: 'Weather Application',
     description: 'Beautiful weather app with geolocation support, hourly forecasts, and smooth animations powered by OpenWeather API.',
     tags: ['React', 'API', 'Geolocation', 'CSS Animations'],
-    image: 'https://source.unsplash.com/collection/190728/400x300?sig=4',
+    icons: ['⚛️', '🔌', '📍', '🎨'],
+    image: '/images/project4.svg',
     live: '#',
     source: '#'
   },
@@ -38,7 +42,8 @@ const projects = [
     title: 'Social Media Feed',
     description: 'Responsive social media feed with infinite scroll, like/comment functionality, and optimized image loading.',
     tags: ['React', 'Redux', 'Responsive', 'Optimization'],
-    image: 'https://source.unsplash.com/collection/1098258/400x300?sig=5',
+    icons: ['⚛️', '🔄', '📱', '⚡'],
+    image: '/images/project5.svg',
     live: '#',
     source: '#'
   },
@@ -46,7 +51,8 @@ const projects = [
     title: 'Portfolio Website',
     description: 'Modern portfolio template with smooth scrolling, animated sections, and mobile-optimized design.',
     tags: ['React', 'Framer Motion', 'Responsive', 'SEO'],
-    image: 'https://source.unsplash.com/collection/190729/400x300?sig=6',
+    icons: ['⚛️', '✨', '📱', '🔍'],
+    image: '/images/project6.svg',
     live: '#',
     source: '#'
   }
@@ -74,6 +80,18 @@ export default function Projects(){
                 <div className="project-tags">
                   {p.tags.map(tag => (
                     <span key={tag} className="project-tag">{tag}</span>
+                  ))}
+                </div>
+                <div className="tech-icons">
+                  {p.icons.map((icon, idx) => (
+                    <motion.span
+                      key={idx}
+                      className="tech-icon"
+                      whileHover={{ scale: 1.3, rotate: 10 }}
+                      title={p.tags[idx]}
+                    >
+                      {icon}
+                    </motion.span>
                   ))}
                 </div>
                 <div className="card-actions">

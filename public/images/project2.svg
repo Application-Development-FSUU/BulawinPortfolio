@@ -1,0 +1,16 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#34c759;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#30b0c0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#grad2)"/>
+  <circle cx="100" cy="100" r="40" fill="rgba(255,255,255,0.2)"/>
+  <circle cx="200" cy="80" r="35" fill="rgba(255,255,255,0.2)"/>
+  <circle cx="300" cy="110" r="38" fill="rgba(255,255,255,0.2)"/>
+  <rect x="80" y="180" width="240" height="60" fill="rgba(255,255,255,0.15)" rx="8"/>
+  <line x1="100" y1="190" x2="320" y2="190" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+  <line x1="100" y1="210" x2="280" y2="210" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+  <text x="200" y="260" font-size="24" font-weight="bold" fill="white" text-anchor="middle">Task Manager</text>
+</svg>

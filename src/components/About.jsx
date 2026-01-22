@@ -2,7 +2,16 @@ import React from 'react'
 import { motion } from 'framer-motion'
 
 export default function About(){
-  const skills = ['React', 'JavaScript (ES6+)', 'TypeScript', 'HTML5 & CSS3', 'Framer Motion', 'Responsive Design', 'API Integration', 'Performance Optimization']
+  const skills = [
+    { name: 'React', icon: '⚛️' },
+    { name: 'JavaScript', icon: '📜' },
+    { name: 'TypeScript', icon: '🔷' },
+    { name: 'HTML5', icon: '🏗️' },
+    { name: 'CSS3', icon: '🎨' },
+    { name: 'Framer Motion', icon: '✨' },
+    { name: 'Node.js', icon: '💚' },
+    { name: 'APIs', icon: '🔌' }
+  ]
 
   return (
     <section id="about" className="about">
@@ -40,13 +49,16 @@ export default function About(){
             <ul className="skills">
               {skills.map((skill, i) => (
                 <motion.li 
-                  key={skill}
+                  key={skill.name}
                   initial={{ opacity: 0, y: 8 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: 0.2 + i * 0.05 }}
+                  whileHover={{ x: 6, scale: 1.05 }}
+                  className="skill-item"
                 >
-                  {skill}
+                  <span className="skill-icon">{skill.icon}</span>
+                  <span className="skill-name">{skill.name}</span>
                 </motion.li>
               ))}
             </ul>

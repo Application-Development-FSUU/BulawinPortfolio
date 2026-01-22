@@ -1,0 +1,27 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ec407a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ab47bc;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#grad5)"/>
+  <!-- Profile circles -->
+  <circle cx="70" cy="80" r="20" fill="rgba(255,255,255,0.3)"/>
+  <circle cx="70" cy="80" r="18" fill="#ff1493"/>
+  <!-- Like button -->
+  <path d="M150 50 Q165 35 180 50 Q180 70 150 90 Q120 70 120 50 Q135 35 150 50" fill="#ff6b9d" opacity="0.7"/>
+  <!-- Posts -->
+  <rect x="40" y="130" width="320" height="70" fill="rgba(255,255,255,0.15)" rx="8"/>
+  <circle cx="60" cy="150" r="8" fill="rgba(255,255,255,0.4)"/>
+  <rect x="80" y="147" width="100" height="5" fill="rgba(255,255,255,0.3)" rx="2"/>
+  <rect x="80" y="160" width="200" height="4" fill="rgba(255,255,255,0.2)" rx="2"/>
+  <path d="M340 160 Q350 150 360 160 Q360 170 340 175 Q320 170 320 160 Q330 150 340 160" fill="#ff6b9d" opacity="0.5"/>
+  <!-- Bottom stats -->
+  <rect x="60" y="230" width="80" height="40" fill="rgba(255,255,255,0.1)" rx="6"/>
+  <text x="100" y="255" font-size="14" font-weight="bold" fill="white" text-anchor="middle">1.2k Likes</text>
+  <rect x="160" y="230" width="80" height="40" fill="rgba(255,255,255,0.1)" rx="6"/>
+  <text x="200" y="255" font-size="14" font-weight="bold" fill="white" text-anchor="middle">324 Comments</text>
+  <rect x="260" y="230" width="80" height="40" fill="rgba(255,255,255,0.1)" rx="6"/>
+  <text x="300" y="255" font-size="14" font-weight="bold" fill="white" text-anchor="middle">89 Shares</text>
+</svg>
